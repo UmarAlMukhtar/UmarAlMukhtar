@@ -70,7 +70,7 @@
 
     <!-- GitHub Actions refreshes the content between these markers. -->
     <!-- calendar:start -->
-    <text class="label" x="771" y="42" text-anchor="end">848 contributions</text>
+    <text class="label" x="771" y="42" text-anchor="end">833 contributions</text>
     <text class="label" x="72" y="82">Dec</text>
     <text class="label" x="163" y="82">Feb</text>
     <text class="label" x="215" y="82">Mar</text>
@@ -84,7 +84,7 @@
     <text class="label" x="670" y="82">Nov</text>
     <text class="label" x="722" y="82">Dec</text>
     <g id="days">
-    <rect class="q2" x="72" y="92" width="10" height="10" rx="2"><title>2025-12-14: 5 contributions</title></rect>
+    <rect class="q1" x="72" y="92" width="10" height="10" rx="2"><title>2025-12-14: 5 contributions</title></rect>
     <rect class="q1" x="72" y="105" width="10" height="10" rx="2"><title>2025-12-15: 3 contributions</title></rect>
     <rect class="q1" x="72" y="118" width="10" height="10" rx="2"><title>2025-12-16: 1 contributions</title></rect>
     <rect class="q2" x="72" y="131" width="10" height="10" rx="2"><title>2025-12-17: 6 contributions</title></rect>
@@ -107,7 +107,7 @@
     <rect class="q0" x="98" y="170" width="10" height="10" rx="2"><title>2026-01-03: 0 contributions</title></rect>
     <rect class="q0" x="111" y="92" width="10" height="10" rx="2"><title>2026-01-04: 0 contributions</title></rect>
     <rect class="q1" x="111" y="105" width="10" height="10" rx="2"><title>2026-01-05: 2 contributions</title></rect>
-    <rect class="q2" x="111" y="118" width="10" height="10" rx="2"><title>2026-01-06: 5 contributions</title></rect>
+    <rect class="q1" x="111" y="118" width="10" height="10" rx="2"><title>2026-01-06: 5 contributions</title></rect>
     <rect class="q0" x="111" y="131" width="10" height="10" rx="2"><title>2026-01-07: 0 contributions</title></rect>
     <rect class="q2" x="111" y="144" width="10" height="10" rx="2"><title>2026-01-08: 9 contributions</title></rect>
     <rect class="q0" x="111" y="157" width="10" height="10" rx="2"><title>2026-01-09: 0 contributions</title></rect>
@@ -116,7 +116,7 @@
     <rect class="q1" x="124" y="105" width="10" height="10" rx="2"><title>2026-01-12: 3 contributions</title></rect>
     <rect class="q1" x="124" y="118" width="10" height="10" rx="2"><title>2026-01-13: 1 contributions</title></rect>
     <rect class="q2" x="124" y="131" width="10" height="10" rx="2"><title>2026-01-14: 8 contributions</title></rect>
-    <rect class="q3" x="124" y="144" width="10" height="10" rx="2"><title>2026-01-15: 10 contributions</title></rect>
+    <rect class="q2" x="124" y="144" width="10" height="10" rx="2"><title>2026-01-15: 10 contributions</title></rect>
     <rect class="q0" x="124" y="157" width="10" height="10" rx="2"><title>2026-01-16: 0 contributions</title></rect>
     <rect class="q0" x="124" y="170" width="10" height="10" rx="2"><title>2026-01-17: 0 contributions</title></rect>
     <rect class="q0" x="137" y="92" width="10" height="10" rx="2"><title>2026-01-18: 0 contributions</title></rect>
@@ -142,7 +142,7 @@
     <rect class="q0" x="163" y="170" width="10" height="10" rx="2"><title>2026-02-07: 0 contributions</title></rect>
     <rect class="q0" x="176" y="92" width="10" height="10" rx="2"><title>2026-02-08: 0 contributions</title></rect>
     <rect class="q1" x="176" y="105" width="10" height="10" rx="2"><title>2026-02-09: 1 contributions</title></rect>
-    <rect class="q2" x="176" y="118" width="10" height="10" rx="2"><title>2026-02-10: 5 contributions</title></rect>
+    <rect class="q1" x="176" y="118" width="10" height="10" rx="2"><title>2026-02-10: 5 contributions</title></rect>
     <rect class="q0" x="176" y="131" width="10" height="10" rx="2"><title>2026-02-11: 0 contributions</title></rect>
     <rect class="q0" x="176" y="144" width="10" height="10" rx="2"><title>2026-02-12: 0 contributions</title></rect>
     <rect class="q0" x="176" y="157" width="10" height="10" rx="2"><title>2026-02-13: 0 contributions</title></rect>
@@ -167,7 +167,7 @@
     <rect class="q1" x="215" y="131" width="10" height="10" rx="2"><title>2026-03-04: 1 contributions</title></rect>
     <rect class="q2" x="215" y="144" width="10" height="10" rx="2"><title>2026-03-05: 7 contributions</title></rect>
     <rect class="q1" x="215" y="157" width="10" height="10" rx="2"><title>2026-03-06: 1 contributions</title></rect>
-    <rect class="q3" x="215" y="170" width="10" height="10" rx="2"><title>2026-03-07: 10 contributions</title></rect>
+    <rect class="q2" x="215" y="170" width="10" height="10" rx="2"><title>2026-03-07: 10 contributions</title></rect>
     <rect class="q0" x="228" y="92" width="10" height="10" rx="2"><title>2026-03-08: 0 contributions</title></rect>
     <rect class="q0" x="228" y="105" width="10" height="10" rx="2"><title>2026-03-09: 0 contributions</title></rect>
     <rect class="q0" x="228" y="118" width="10" height="10" rx="2"><title>2026-03-10: 0 contributions</title></rect>
@@ -201,8 +201,8 @@
     <rect class="q0" x="280" y="118" width="10" height="10" rx="2"><title>2026-04-07: 0 contributions</title></rect>
     <rect class="q0" x="280" y="131" width="10" height="10" rx="2"><title>2026-04-08: 0 contributions</title></rect>
     <rect class="q1" x="280" y="144" width="10" height="10" rx="2"><title>2026-04-09: 2 contributions</title></rect>
-    <rect class="q2" x="280" y="157" width="10" height="10" rx="2"><title>2026-04-10: 5 contributions</title></rect>
-    <rect class="q2" x="280" y="170" width="10" height="10" rx="2"><title>2026-04-11: 5 contributions</title></rect>
+    <rect class="q1" x="280" y="157" width="10" height="10" rx="2"><title>2026-04-10: 5 contributions</title></rect>
+    <rect class="q1" x="280" y="170" width="10" height="10" rx="2"><title>2026-04-11: 5 contributions</title></rect>
     <rect class="q1" x="293" y="92" width="10" height="10" rx="2"><title>2026-04-12: 1 contributions</title></rect>
     <rect class="q0" x="293" y="105" width="10" height="10" rx="2"><title>2026-04-13: 0 contributions</title></rect>
     <rect class="q1" x="293" y="118" width="10" height="10" rx="2"><title>2026-04-14: 2 contributions</title></rect>
@@ -214,7 +214,7 @@
     <rect class="q0" x="306" y="105" width="10" height="10" rx="2"><title>2026-04-20: 0 contributions</title></rect>
     <rect class="q1" x="306" y="118" width="10" height="10" rx="2"><title>2026-04-21: 1 contributions</title></rect>
     <rect class="q3" x="306" y="131" width="10" height="10" rx="2"><title>2026-04-22: 12 contributions</title></rect>
-    <rect class="q2" x="306" y="144" width="10" height="10" rx="2"><title>2026-04-23: 5 contributions</title></rect>
+    <rect class="q1" x="306" y="144" width="10" height="10" rx="2"><title>2026-04-23: 5 contributions</title></rect>
     <rect class="q1" x="306" y="157" width="10" height="10" rx="2"><title>2026-04-24: 1 contributions</title></rect>
     <rect class="q0" x="306" y="170" width="10" height="10" rx="2"><title>2026-04-25: 0 contributions</title></rect>
     <rect class="q0" x="319" y="92" width="10" height="10" rx="2"><title>2026-04-26: 0 contributions</title></rect>
@@ -229,7 +229,7 @@
     <rect class="q0" x="332" y="118" width="10" height="10" rx="2"><title>2026-05-05: 0 contributions</title></rect>
     <rect class="q0" x="332" y="131" width="10" height="10" rx="2"><title>2026-05-06: 0 contributions</title></rect>
     <rect class="q0" x="332" y="144" width="10" height="10" rx="2"><title>2026-05-07: 0 contributions</title></rect>
-    <rect class="q2" x="332" y="157" width="10" height="10" rx="2"><title>2026-05-08: 5 contributions</title></rect>
+    <rect class="q1" x="332" y="157" width="10" height="10" rx="2"><title>2026-05-08: 5 contributions</title></rect>
     <rect class="q0" x="332" y="170" width="10" height="10" rx="2"><title>2026-05-09: 0 contributions</title></rect>
     <rect class="q0" x="345" y="92" width="10" height="10" rx="2"><title>2026-05-10: 0 contributions</title></rect>
     <rect class="q0" x="345" y="105" width="10" height="10" rx="2"><title>2026-05-11: 0 contributions</title></rect>
@@ -240,7 +240,7 @@
     <rect class="q2" x="345" y="170" width="10" height="10" rx="2"><title>2026-05-16: 8 contributions</title></rect>
     <rect class="q0" x="358" y="92" width="10" height="10" rx="2"><title>2026-05-17: 0 contributions</title></rect>
     <rect class="q0" x="358" y="105" width="10" height="10" rx="2"><title>2026-05-18: 0 contributions</title></rect>
-    <rect class="q2" x="358" y="118" width="10" height="10" rx="2"><title>2026-05-19: 5 contributions</title></rect>
+    <rect class="q1" x="358" y="118" width="10" height="10" rx="2"><title>2026-05-19: 5 contributions</title></rect>
     <rect class="q2" x="358" y="131" width="10" height="10" rx="2"><title>2026-05-20: 6 contributions</title></rect>
     <rect class="q3" x="358" y="144" width="10" height="10" rx="2"><title>2026-05-21: 13 contributions</title></rect>
     <rect class="q0" x="358" y="157" width="10" height="10" rx="2"><title>2026-05-22: 0 contributions</title></rect>
@@ -259,13 +259,13 @@
     <rect class="q0" x="384" y="144" width="10" height="10" rx="2"><title>2026-06-04: 0 contributions</title></rect>
     <rect class="q0" x="384" y="157" width="10" height="10" rx="2"><title>2026-06-05: 0 contributions</title></rect>
     <rect class="q2" x="384" y="170" width="10" height="10" rx="2"><title>2026-06-06: 6 contributions</title></rect>
-    <rect class="q2" x="397" y="92" width="10" height="10" rx="2"><title>2026-06-07: 5 contributions</title></rect>
+    <rect class="q1" x="397" y="92" width="10" height="10" rx="2"><title>2026-06-07: 5 contributions</title></rect>
     <rect class="q2" x="397" y="105" width="10" height="10" rx="2"><title>2026-06-08: 8 contributions</title></rect>
     <rect class="q0" x="397" y="118" width="10" height="10" rx="2"><title>2026-06-09: 0 contributions</title></rect>
     <rect class="q0" x="397" y="131" width="10" height="10" rx="2"><title>2026-06-10: 0 contributions</title></rect>
     <rect class="q0" x="397" y="144" width="10" height="10" rx="2"><title>2026-06-11: 0 contributions</title></rect>
     <rect class="q1" x="397" y="157" width="10" height="10" rx="2"><title>2026-06-12: 1 contributions</title></rect>
-    <rect class="q2" x="397" y="170" width="10" height="10" rx="2"><title>2026-06-13: 5 contributions</title></rect>
+    <rect class="q1" x="397" y="170" width="10" height="10" rx="2"><title>2026-06-13: 5 contributions</title></rect>
     <rect class="q0" x="410" y="92" width="10" height="10" rx="2"><title>2026-06-14: 0 contributions</title></rect>
     <rect class="q0" x="410" y="105" width="10" height="10" rx="2"><title>2026-06-15: 0 contributions</title></rect>
     <rect class="q1" x="410" y="118" width="10" height="10" rx="2"><title>2026-06-16: 4 contributions</title></rect>
@@ -278,7 +278,7 @@
     <rect class="q4" x="423" y="118" width="10" height="10" rx="2"><title>2026-06-23: 16 contributions</title></rect>
     <rect class="q2" x="423" y="131" width="10" height="10" rx="2"><title>2026-06-24: 6 contributions</title></rect>
     <rect class="q0" x="423" y="144" width="10" height="10" rx="2"><title>2026-06-25: 0 contributions</title></rect>
-    <rect class="q2" x="423" y="157" width="10" height="10" rx="2"><title>2026-06-26: 5 contributions</title></rect>
+    <rect class="q1" x="423" y="157" width="10" height="10" rx="2"><title>2026-06-26: 5 contributions</title></rect>
     <rect class="q0" x="423" y="170" width="10" height="10" rx="2"><title>2026-06-27: 0 contributions</title></rect>
     <rect class="q0" x="436" y="92" width="10" height="10" rx="2"><title>2026-06-28: 0 contributions</title></rect>
     <rect class="q0" x="436" y="105" width="10" height="10" rx="2"><title>2026-06-29: 0 contributions</title></rect>
@@ -291,10 +291,10 @@
     <rect class="q1" x="449" y="105" width="10" height="10" rx="2"><title>2026-07-06: 3 contributions</title></rect>
     <rect class="q0" x="449" y="118" width="10" height="10" rx="2"><title>2026-07-07: 0 contributions</title></rect>
     <rect class="q1" x="449" y="131" width="10" height="10" rx="2"><title>2026-07-08: 2 contributions</title></rect>
-    <rect class="q2" x="449" y="144" width="10" height="10" rx="2"><title>2026-07-09: 5 contributions</title></rect>
+    <rect class="q1" x="449" y="144" width="10" height="10" rx="2"><title>2026-07-09: 5 contributions</title></rect>
     <rect class="q0" x="449" y="157" width="10" height="10" rx="2"><title>2026-07-10: 0 contributions</title></rect>
     <rect class="q2" x="449" y="170" width="10" height="10" rx="2"><title>2026-07-11: 9 contributions</title></rect>
-    <rect class="q2" x="462" y="92" width="10" height="10" rx="2"><title>2026-07-12: 5 contributions</title></rect>
+    <rect class="q1" x="462" y="92" width="10" height="10" rx="2"><title>2026-07-12: 5 contributions</title></rect>
     <rect class="q1" x="462" y="105" width="10" height="10" rx="2"><title>2026-07-13: 2 contributions</title></rect>
     <rect class="q0" x="462" y="118" width="10" height="10" rx="2"><title>2026-07-14: 0 contributions</title></rect>
     <rect class="q2" x="462" y="131" width="10" height="10" rx="2"><title>2026-07-15: 6 contributions</title></rect>
@@ -336,7 +336,7 @@
     <rect class="q0" x="527" y="144" width="10" height="10" rx="2"><title>2026-08-20: 0 contributions</title></rect>
     <rect class="q0" x="527" y="157" width="10" height="10" rx="2"><title>2026-08-21: 0 contributions</title></rect>
     <rect class="q0" x="527" y="170" width="10" height="10" rx="2"><title>2026-08-22: 0 contributions</title></rect>
-    <rect class="q2" x="540" y="92" width="10" height="10" rx="2"><title>2026-08-23: 5 contributions</title></rect>
+    <rect class="q1" x="540" y="92" width="10" height="10" rx="2"><title>2026-08-23: 5 contributions</title></rect>
     <rect class="q0" x="540" y="105" width="10" height="10" rx="2"><title>2026-08-24: 0 contributions</title></rect>
     <rect class="q0" x="540" y="118" width="10" height="10" rx="2"><title>2026-08-25: 0 contributions</title></rect>
     <rect class="q0" x="540" y="131" width="10" height="10" rx="2"><title>2026-08-26: 0 contributions</title></rect>
@@ -395,7 +395,7 @@
     <rect class="q2" x="644" y="92" width="10" height="10" rx="2"><title>2026-10-18: 9 contributions</title></rect>
     <rect class="q0" x="644" y="105" width="10" height="10" rx="2"><title>2026-10-19: 0 contributions</title></rect>
     <rect class="q1" x="644" y="118" width="10" height="10" rx="2"><title>2026-10-20: 2 contributions</title></rect>
-    <rect class="q2" x="644" y="131" width="10" height="10" rx="2"><title>2026-10-21: 5 contributions</title></rect>
+    <rect class="q1" x="644" y="131" width="10" height="10" rx="2"><title>2026-10-21: 5 contributions</title></rect>
     <rect class="q0" x="644" y="144" width="10" height="10" rx="2"><title>2026-10-22: 0 contributions</title></rect>
     <rect class="q0" x="644" y="157" width="10" height="10" rx="2"><title>2026-10-23: 0 contributions</title></rect>
     <rect class="q4" x="644" y="170" width="10" height="10" rx="2"><title>2026-10-24: 40 contributions</title></rect>
@@ -418,10 +418,10 @@
     <rect class="q0" x="683" y="118" width="10" height="10" rx="2"><title>2026-11-10: 0 contributions</title></rect>
     <rect class="q1" x="683" y="131" width="10" height="10" rx="2"><title>2026-11-11: 4 contributions</title></rect>
     <rect class="q0" x="683" y="144" width="10" height="10" rx="2"><title>2026-11-12: 0 contributions</title></rect>
-    <rect class="q3" x="683" y="157" width="10" height="10" rx="2"><title>2026-11-13: 10 contributions</title></rect>
+    <rect class="q2" x="683" y="157" width="10" height="10" rx="2"><title>2026-11-13: 10 contributions</title></rect>
     <rect class="q0" x="683" y="170" width="10" height="10" rx="2"><title>2026-11-14: 0 contributions</title></rect>
     <rect class="q1" x="696" y="92" width="10" height="10" rx="2"><title>2026-11-15: 3 contributions</title></rect>
-    <rect class="q2" x="696" y="105" width="10" height="10" rx="2"><title>2026-11-16: 5 contributions</title></rect>
+    <rect class="q1" x="696" y="105" width="10" height="10" rx="2"><title>2026-11-16: 5 contributions</title></rect>
     <rect class="q1" x="696" y="118" width="10" height="10" rx="2"><title>2026-11-17: 4 contributions</title></rect>
     <rect class="q0" x="696" y="131" width="10" height="10" rx="2"><title>2026-11-18: 0 contributions</title></rect>
     <rect class="q3" x="696" y="144" width="10" height="10" rx="2"><title>2026-11-19: 14 contributions</title></rect>
@@ -439,16 +439,17 @@
     <rect class="q4" x="722" y="118" width="10" height="10" rx="2"><title>2026-12-01: 22 contributions</title></rect>
     <rect class="q4" x="722" y="131" width="10" height="10" rx="2"><title>2026-12-02: 17 contributions</title></rect>
     <rect class="q1" x="722" y="144" width="10" height="10" rx="2"><title>2026-12-03: 2 contributions</title></rect>
-    <rect class="q2" x="722" y="157" width="10" height="10" rx="2"><title>2026-12-04: 5 contributions</title></rect>
+    <rect class="q1" x="722" y="157" width="10" height="10" rx="2"><title>2026-12-04: 5 contributions</title></rect>
     <rect class="q2" x="722" y="170" width="10" height="10" rx="2"><title>2026-12-05: 7 contributions</title></rect>
     <rect class="q3" x="735" y="92" width="10" height="10" rx="2"><title>2026-12-06: 13 contributions</title></rect>
     <rect class="q1" x="735" y="105" width="10" height="10" rx="2"><title>2026-12-07: 2 contributions</title></rect>
-    <rect class="q2" x="735" y="118" width="10" height="10" rx="2"><title>2026-12-08: 5 contributions</title></rect>
+    <rect class="q1" x="735" y="118" width="10" height="10" rx="2"><title>2026-12-08: 5 contributions</title></rect>
     <rect class="q2" x="735" y="131" width="10" height="10" rx="2"><title>2026-12-09: 8 contributions</title></rect>
     <rect class="q0" x="735" y="144" width="10" height="10" rx="2"><title>2026-12-10: 0 contributions</title></rect>
     <rect class="q1" x="735" y="157" width="10" height="10" rx="2"><title>2026-12-11: 1 contributions</title></rect>
     <rect class="q4" x="735" y="170" width="10" height="10" rx="2"><title>2026-12-12: 18 contributions</title></rect>
-    <rect class="q4" x="748" y="92" width="10" height="10" rx="2"><title>2026-12-13: 18 contributions</title></rect>
+    <rect class="q4" x="748" y="92" width="10" height="10" rx="2"><title>2026-12-13: 20 contributions</title></rect>
+    <rect class="q2" x="748" y="105" width="10" height="10" rx="2"><title>2026-12-14: 7 contributions</title></rect>
     </g>
     <!-- calendar:end -->
   </g>
